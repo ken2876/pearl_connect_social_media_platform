@@ -1,0 +1,46 @@
+name: pearl_connect
+description: A WhatsApp-style chat application built with Flutter and Firebase.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Firebase
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.7.0
+  cloud_firestore: ^5.6.12
+  firebase_storage: ^12.4.10
+  firebase_messaging: ^15.2.10
+
+  # State Management
+  provider: ^6.0.0
+
+  # Utilities
+  web_socket_channel: ^2.4.0
+  uuid: ^4.2.1
+  intl: ^0.19.0
+  cached_network_image: ^3.3.1
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.2.3
+
+  # File & Media
+  file_picker: ^8.3.7
+  image_picker: ^1.0.8
+  flutter_contacts: ^1.1.7
+
+  # Permissions
+  permission_handler: ^11.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.1
+
+flutter:
+  uses-material-design: true
